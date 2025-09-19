@@ -10,14 +10,16 @@ btn.addEventListener("click", fetchApi);
 async function fetchApi(){
     const res = await fetch("https://jsonplaceholder.typicode.com/posts");
     const data = await res.json();
+    const post = data[0];
     console.log(data);
-    userId.innerHTML = data.userId;
+    userId.innerHTML = post.userId;
     console.log(data);
-    id.innerHTML = data.id;
+    id.innerHTML = post.id;
     console.log(data);
-    title.innerHTML = data.title;
+    title.innerHTML = post.title;
     console.log(data);
-    body.innerHTML = data.body;
+    body.innerHTML = post.body;
     console.log(data);
 
 }
+
