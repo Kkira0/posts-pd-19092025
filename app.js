@@ -1,4 +1,9 @@
 const btn = document.getElementById("btn");
+const userId = document.getElementById("userId");
+const id = document.getElementById("id");
+const title = document.getElementById("title");
+const body = document.getElementById("body");
+btn.addEventListener("click", fetchApi);
 
 
 
