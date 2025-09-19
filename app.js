@@ -14,7 +14,7 @@ btn.addEventListener("click", fetchApi);
 
 async function fetchApi(limit = 5){
     status.textContent = "Loading ..";
-    const res = await fetch("https://jsonplaceholder.typicode.com/posts");
+    const res = await fetch("https://jsonplaceholder.typicode.com/posts?_limit=$(limit)");
     const data = await res.json();
     const post = data[1];
 
